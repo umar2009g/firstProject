@@ -1,0 +1,10 @@
+kewikfefke
+re
+g
+e
+g
+re
+getattr(rg
+        reg
+re
+)
